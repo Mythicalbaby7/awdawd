@@ -1,0 +1,15 @@
+name: ArtifactOfPoseidon
+version: '1.0'
+main: com.isaac.artifactofposeidon.ArtifactOfPoseidon
+api-version: '1.21'
+author: Isaac
+description: Gives the Artifact of Poseidon - right-click for a totem-like burst that grants Resistance for 15 seconds, 25s cooldown.
+commands:
+  artifactofposeidon:
+    description: Gives you the Artifact of Poseidon.
+    usage: /<command>
+    permission: artifactofposeidon.give
+permissions:
+  artifactofposeidon.give:
+    description: Allows use of /artifactofposeidon
+    default: op
